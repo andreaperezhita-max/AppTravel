@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+<title>Page 12</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<style type="text/css">
+<!--
+	p {margin: 0; padding: 0;}	.ft00{font-size:20px;font-family:BCDFEE+Calibri;color:#000000;}
+	.ft01{font-size:20px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft02{font-size:18px;font-family:BCDIEE+Aptos;color:#000000;}
+	.ft03{font-size:20px;line-height:24px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft04{font-size:20px;line-height:23px;font-family:BCDEEE+Calibri;color:#000000;}
+-->
+</style>
+</head>
+<body bgcolor="#A0A0A0" vlink="blue" link="blue">
+<div id="page12-div" style="position:relative;width:892px;height:1263px;">
+<img width="892" height="1263" src="index012.png" alt="background image"/>
+<p style="position:absolute;top:110px;left:128px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:134px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;box&#160;=&#160;document.getElementById('chat-messages');</p>
+<p style="position:absolute;top:134px;left:630px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:158px;left:128px;white-space:nowrap" class="ft04">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;box.innerHTML&#160;+=&#160;`&lt;div&#160;class=&#34;flex&#160;justify-end&#34;&gt;&lt;div&#160;class=&#34;bg-indigo-<br/>600&#160;text-white&#160;p-4&#160;rounded-2xl&#160;rounded-tr-none&#160;shadow-sm&#160;text-sm&#160;font-<br/>bold&#34;&gt;${msg}&lt;/div&gt;&lt;/div&gt;`;</p>
+<p style="position:absolute;top:206px;left:347px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:230px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;input.value&#160;=&#160;'';</p>
+<p style="position:absolute;top:230px;left:302px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:253px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;box.scrollTop&#160;=&#160;box.scrollHeight;</p>
+<p style="position:absolute;top:253px;left:438px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:277px;left:128px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:301px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;try&#160;{</p>
+<p style="position:absolute;top:301px;left:213px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:325px;left:128px;white-space:nowrap" class="ft04">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;response&#160;=&#160;await&#160;<br/>fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-<br/>flash-preview-09-2025:generateContent?key=${apiKey}`, {</p>
+<p style="position:absolute;top:372px;left:589px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:396px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;method:&#160;'POST',</p>
+<p style="position:absolute;top:396px;left:343px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:420px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;headers:&#160;{'Content-Type':&#160;'application/json'},</p>
+<p style="position:absolute;top:420px;left:569px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:444px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;body:&#160;JSON.stringify({</p>
+<p style="position:absolute;top:444px;left:387px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:468px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;contents:&#160;[{&#160;parts:&#160;[{&#160;text:&#160;msg&#160;}]&#160;}],</p>
+<p style="position:absolute;top:468px;left:507px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:491px;left:128px;white-space:nowrap" class="ft04">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;systemInstruction:&#160;{&#160;parts:&#160;[{&#160;text:&#160;`Ets&#160;un&#160;guia&#160;local&#160;expert&#160;a&#160;<br/>${currentTrip.dest}. Respon&#160;de&#160;forma&#160;amable&#160;i&#160;concisa&#160;en&#160;català. Tens&#160;aquest&#160;<br/>context:&#160;${JSON.stringify(currentTrip)}` }]&#160;}</p>
+<p style="position:absolute;top:539px;left:463px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:563px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;})</p>
+<p style="position:absolute;top:563px;left:228px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:587px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;});</p>
+<p style="position:absolute;top:587px;left:215px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:610px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;data&#160;=&#160;await&#160;response.json();</p>
+<p style="position:absolute;top:610px;left:475px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:634px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;aiMsg&#160;=&#160;data.candidates[0].content.parts[0].text;</p>
+<p style="position:absolute;top:634px;left:635px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:658px;left:128px;white-space:nowrap" class="ft04">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;box.innerHTML&#160;+=&#160;`&lt;div&#160;class=&#34;flex&#160;justify-start&#34;&gt;&lt;div&#160;class=&#34;bg-white&#160;<br/>p-4&#160;rounded-2xl&#160;rounded-tl-none&#160;shadow-sm&#160;text-sm&#160;font-<br/>bold&#34;&gt;${aiMsg}&lt;/div&gt;&lt;/div&gt;`;</p>
+<p style="position:absolute;top:706px;left:362px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:730px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}&#160;catch(e)&#160;{</p>
+<p style="position:absolute;top:730px;left:266px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:753px;left:128px;white-space:nowrap" class="ft04">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;box.innerHTML&#160;+=&#160;`&lt;div&#160;class=&#34;flex&#160;justify-start&#34;&gt;&lt;div&#160;class=&#34;bg-red-50&#160;<br/>text-red-600&#160;p-4&#160;rounded-2xl&#160;shadow-sm&#160;text-sm&#160;font-bold&#34;&gt;Error de&#160;<br/>connexió.&lt;/div&gt;&lt;/div&gt;`;</p>
+<p style="position:absolute;top:801px;left:316px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:825px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}</p>
+<p style="position:absolute;top:825px;left:186px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:849px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;box.scrollTop&#160;=&#160;box.scrollHeight;</p>
+<p style="position:absolute;top:849px;left:438px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:873px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}</p>
+<p style="position:absolute;top:873px;left:169px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:896px;left:128px;white-space:nowrap" class="ft01">&#160; &#160;&#160;&lt;/script&gt;</p>
+<p style="position:absolute;top:896px;left:216px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:920px;left:128px;white-space:nowrap" class="ft01">&lt;/body&gt;</p>
+<p style="position:absolute;top:920px;left:194px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:944px;left:128px;white-space:nowrap" class="ft01">&lt;/html&gt;</p>
+<p style="position:absolute;top:941px;left:191px;white-space:nowrap" class="ft02">&#160;</p>
+</div>
+</body>
+</html>

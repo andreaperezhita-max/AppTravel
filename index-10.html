@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+<title>Page 10</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<style type="text/css">
+<!--
+	p {margin: 0; padding: 0;}	.ft00{font-size:20px;font-family:BCDFEE+Calibri;color:#000000;}
+	.ft01{font-size:20px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft02{font-size:20px;line-height:23px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft03{font-size:20px;line-height:24px;font-family:BCDEEE+Calibri;color:#000000;}
+-->
+</style>
+</head>
+<body bgcolor="#A0A0A0" vlink="blue" link="blue">
+<div id="page10-div" style="position:relative;width:892px;height:1263px;">
+<img width="892" height="1263" src="index010.png" alt="background image"/>
+<p style="position:absolute;top:110px;left:128px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:134px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;document.getElementById('trip-img').src =&#160;currentTrip.imageUrl;</p>
+<p style="position:absolute;top:134px;left:694px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:158px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;document.getElementById('trip-title-name').innerText&#160;=&#160;currentTrip.dest;</p>
+<p style="position:absolute;top:158px;left:762px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:182px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;document.getElementById('trip-subtitle').innerText&#160;=&#160;currentTrip.title;</p>
+<p style="position:absolute;top:182px;left:737px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:206px;left:128px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:230px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;// Render&#160;Itinerari</p>
+<p style="position:absolute;top:230px;left:325px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:253px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;itin&#160;=&#160;document.getElementById('tab-itinerary');</p>
+<p style="position:absolute;top:253px;left:609px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:277px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;itin.innerHTML&#160;=&#160;`&lt;div&#160;class=&#34;bg-white&#160;p-8&#160;rounded-[32px]&#160;shadow-sm&#160;<br/>italic&#160;text-slate-500&#160;text-center&#160;font-<br/>medium&#34;&gt;&#34;${currentTrip.description}&#34;&lt;/div&gt;`;</p>
+<p style="position:absolute;top:325px;left:493px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:348px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;currentTrip.days.forEach(d&#160;=&gt;&#160;{</p>
+<p style="position:absolute;top:348px;left:427px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:372px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;dayDiv&#160;=&#160;document.createElement('div');</p>
+<p style="position:absolute;top:372px;left:569px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:396px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;dayDiv.innerHTML&#160;=&#160;`</p>
+<p style="position:absolute;top:396px;left:369px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:420px;left:128px;white-space:nowrap" class="ft02">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;h5&#160;class=&#34;text-2xl&#160;font-black&#160;text-slate-900&#160;mb-4&#34;&gt;Dia&#160;${d.day}:&#160;<br/>${d.title}&lt;/h5&gt;</p>
+<p style="position:absolute;top:444px;left:243px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:468px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;div&#160;class=&#34;space-y-4&#34;&gt;</p>
+<p style="position:absolute;top:468px;left:402px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:491px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;${d.activities.map(a&#160;=&gt;&#160;`</p>
+<p style="position:absolute;top:491px;left:424px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:515px;left:128px;white-space:nowrap" class="ft02">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;div&#160;class=&#34;bg-white&#160;p-5&#160;rounded-2xl&#160;shadow-sm&#160;border&#160;border-<br/>slate-50&#160;flex&#160;items-start&#160;gap-4&#34;&gt;</p>
+<p style="position:absolute;top:539px;left:382px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:563px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;span&#160;class=&#34;text-indigo-600&#160;mt-1&#34;&gt;&lt;i&#160;data-lucide=&#34;check-<br/>circle-2&#34;&#160;class=&#34;w-5&#160;h-5&#34;&gt;&lt;/i&gt;&lt;/span&gt;</p>
+<p style="position:absolute;top:587px;left:426px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:610px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;span&#160;class=&#34;font-bold&#160;text-slate-700&#34;&gt;${a}&lt;/span&gt;</p>
+<p style="position:absolute;top:610px;left:678px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:634px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/div&gt;</p>
+<p style="position:absolute;top:634px;left:302px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:658px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`).join('')}</p>
+<p style="position:absolute;top:658px;left:306px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:682px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/div&gt;</p>
+<p style="position:absolute;top:682px;left:266px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:706px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`;</p>
+<p style="position:absolute;top:706px;left:209px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:730px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;itin.appendChild(dayDiv);</p>
+<p style="position:absolute;top:730px;left:399px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:753px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;});</p>
+<p style="position:absolute;top:753px;left:198px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:777px;left:128px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:801px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;// Render&#160;Packing</p>
+<p style="position:absolute;top:801px;left:322px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:825px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;pack&#160;=&#160;document.getElementById('tab-packing');</p>
+<p style="position:absolute;top:825px;left:613px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:849px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;pack.innerHTML&#160;=&#160;'&lt;h5&#160;class=&#34;text-2xl&#160;font-black&#160;mb-6&#34;&gt;Llista&#160;de&#160;<br/>Maleta&lt;/h5&gt;';</p>
+<p style="position:absolute;top:873px;left:240px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:896px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;packGrid&#160;=&#160;document.createElement('div');</p>
+<p style="position:absolute;top:896px;left:568px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:920px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;packGrid.className&#160;=&#160;&#34;grid&#160;grid-cols-2&#160;gap-3&#34;;</p>
+<p style="position:absolute;top:920px;left:547px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:944px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;currentTrip.packing.forEach(item&#160;=&gt;&#160;{</p>
+<p style="position:absolute;top:944px;left:478px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:968px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;i&#160;=&#160;document.createElement('div');</p>
+<p style="position:absolute;top:968px;left:520px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:991px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;i.className&#160;=&#160;&#34;bg-white&#160;p-4&#160;rounded-xl&#160;shadow-sm&#160;font-bold&#160;text-sm&#160;<br/>text-slate-600&#160;flex&#160;items-center&#160;gap-3&#34;;</p>
+<p style="position:absolute;top:1015px;left:439px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:1039px;left:128px;white-space:nowrap" class="ft02">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;i.innerHTML&#160;=&#160;`&lt;input&#160;type=&#34;checkbox&#34;&#160;class=&#34;w-5&#160;h-5&#160;rounded-lg&#160;<br/>border-slate-200&#160;text-indigo-600&#34;&gt;&#160;${item}`;</p>
+<p style="position:absolute;top:1063px;left:478px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:1087px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;packGrid.appendChild(i);</p>
+<p style="position:absolute;top:1087px;left:395px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:1110px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;});</p>
+<p style="position:absolute;top:1110px;left:198px;white-space:nowrap" class="ft00">&#160;</p>
+<p style="position:absolute;top:1134px;left:128px;white-space:nowrap" class="ft01">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;pack.appendChild(packGrid);</p>
+<p style="position:absolute;top:1134px;left:410px;white-space:nowrap" class="ft00">&#160;</p>
+</div>
+</body>
+</html>

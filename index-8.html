@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+<title>Page 8</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<style type="text/css">
+<!--
+	p {margin: 0; padding: 0;}	.ft00{font-size:20px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft01{font-size:20px;font-family:BCDFEE+Calibri;color:#000000;}
+	.ft02{font-size:20px;line-height:24px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft03{font-size:20px;line-height:23px;font-family:BCDEEE+Calibri;color:#000000;}
+-->
+</style>
+</head>
+<body bgcolor="#A0A0A0" vlink="blue" link="blue">
+<div id="page8-div" style="position:relative;width:892px;height:1263px;">
+<img width="892" height="1263" src="index008.png" alt="background image"/>
+<p style="position:absolute;top:110px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;response&#160;=&#160;await&#160;<br/>fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-<br/>flash-preview-09-2025:generateContent?key=${apiKey}`, {</p>
+<p style="position:absolute;top:158px;left:589px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:182px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;method:&#160;'POST',</p>
+<p style="position:absolute;top:182px;left:343px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:206px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;headers:&#160;{'Content-Type':&#160;'application/json'},</p>
+<p style="position:absolute;top:206px;left:569px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:230px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;body:&#160;JSON.stringify({</p>
+<p style="position:absolute;top:230px;left:387px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:253px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;contents:&#160;[{&#160;parts:&#160;[{&#160;text:&#160;prompt&#160;}]&#160;}],</p>
+<p style="position:absolute;top:253px;left:534px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:277px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;generationConfig:&#160;{&#160;responseMimeType:&#160;&#34;application/json&#34;&#160;}</p>
+<p style="position:absolute;top:277px;left:711px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:301px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;})</p>
+<p style="position:absolute;top:301px;left:228px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:325px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;});</p>
+<p style="position:absolute;top:325px;left:215px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:348px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;data&#160;=&#160;await&#160;response.json();</p>
+<p style="position:absolute;top:348px;left:475px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:372px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;result&#160;=&#160;JSON.parse(data.candidates[0].content.parts[0].text);</p>
+<p style="position:absolute;top:372px;left:734px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:396px;left:128px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:420px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;// 2. Imatge&#160;(Fallback&#160;si&#160;falla&#160;Imagen)</p>
+<p style="position:absolute;top:420px;left:490px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:444px;left:128px;white-space:nowrap" class="ft02">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;let&#160;imageUrl =&#160;`https://images.unsplash.com/photo-1476514525535-<br/>07fb3b4ae5f1?q=80&amp;w=1000&amp;auto=format&amp;fit=crop`;</p>
+<p style="position:absolute;top:468px;left:564px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:491px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;try&#160;{</p>
+<p style="position:absolute;top:491px;left:231px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:515px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;imgResponse&#160;=&#160;await&#160;<br/>fetch(`https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-<br/>generate-001:predict?key=${apiKey}`, {</p>
+<p style="position:absolute;top:563px;left:438px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:587px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;method:&#160;'POST',</p>
+<p style="position:absolute;top:587px;left:361px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:610px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;body:&#160;JSON.stringify({</p>
+<p style="position:absolute;top:610px;left:404px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:634px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;instances:&#160;{&#160;prompt:&#160;`Cinematic&#160;travel&#160;photography&#160;of&#160;${dest},&#160;<br/>professional&#160;lighting,&#160;4k` },</p>
+<p style="position:absolute;top:658px;left:337px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:682px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;parameters:&#160;{&#160;sampleCount:&#160;1&#160;}</p>
+<p style="position:absolute;top:682px;left:498px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:706px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;})</p>
+<p style="position:absolute;top:706px;left:245px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:730px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;});</p>
+<p style="position:absolute;top:730px;left:233px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:753px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;imgData&#160;=&#160;await&#160;imgResponse.json();</p>
+<p style="position:absolute;top:753px;left:556px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:777px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;if(imgData.predictions?.[0]?.bytesBase64Encoded)&#160;{</p>
+<p style="position:absolute;top:777px;left:627px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:801px;left:128px;white-space:nowrap" class="ft02">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;imageUrl =&#160;<br/>`data:image/png;base64,${imgData.predictions[0].bytesBase64Encoded}`;</p>
+<p style="position:absolute;top:825px;left:715px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:849px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}</p>
+<p style="position:absolute;top:849px;left:222px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:873px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}&#160;catch(e)&#160;{&#160;console.error(&#34;Error imatge&#34;,&#160;e);&#160;}</p>
+<p style="position:absolute;top:873px;left:556px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:896px;left:128px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:920px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;newTrip&#160;=&#160;{&#160;...result,&#160;id:&#160;Date.now(),&#160;dest,&#160;imageUrl, type&#160;};</p>
+<p style="position:absolute;top:920px;left:707px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:944px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;trips.unshift(newTrip);</p>
+<p style="position:absolute;top:944px;left:376px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:968px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;localStorage.setItem('tm_trips',&#160;JSON.stringify(trips));</p>
+<p style="position:absolute;top:968px;left:621px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:991px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p style="position:absolute;top:991px;left:198px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1015px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;renderTrips();</p>
+<p style="position:absolute;top:1015px;left:307px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1039px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;openTrip(newTrip.id);</p>
+<p style="position:absolute;top:1039px;left:371px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1063px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}&#160;catch&#160;(error)&#160;{</p>
+<p style="position:absolute;top:1063px;left:301px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1087px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;console.error(error);</p>
+<p style="position:absolute;top:1087px;left:362px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1110px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;alert(&#34;S'ha&#160;produït&#160;un&#160;error al&#160;generar&#160;el&#160;viatge.&#34;);</p>
+<p style="position:absolute;top:1110px;left:594px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1134px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}&#160;finally&#160;{</p>
+<p style="position:absolute;top:1134px;left:249px;white-space:nowrap" class="ft01">&#160;</p>
+</div>
+</body>
+</html>

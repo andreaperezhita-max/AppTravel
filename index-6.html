@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+<title>Page 6</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<style type="text/css">
+<!--
+	p {margin: 0; padding: 0;}	.ft00{font-size:20px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft01{font-size:20px;font-family:BCDFEE+Calibri;color:#000000;}
+	.ft02{font-size:20px;line-height:24px;font-family:BCDEEE+Calibri;color:#000000;}
+	.ft03{font-size:20px;line-height:23px;font-family:BCDEEE+Calibri;color:#000000;}
+-->
+</style>
+</head>
+<body bgcolor="#A0A0A0" vlink="blue" link="blue">
+<div id="page6-div" style="position:relative;width:892px;height:1263px;">
+<img width="892" height="1263" src="index006.png" alt="background image"/>
+<p style="position:absolute;top:110px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;button&#160;onclick=&#34;showView('form')&#34;&#160;class=&#34;w-16&#160;h-16&#160;-mt-16&#160;bg-indigo-<br/>600&#160;text-white&#160;rounded-2xl&#160;flex&#160;items-center&#160;justify-center&#160;shadow-xl&#160;shadow-<br/>indigo-200&#160;border-4&#160;border-slate-50&#34;&gt;</p>
+<p style="position:absolute;top:158px;left:432px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:182px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;i&#160;data-lucide=&#34;plus&#34;&gt;&lt;/i&gt;</p>
+<p style="position:absolute;top:182px;left:405px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:206px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/button&gt;</p>
+<p style="position:absolute;top:206px;left:261px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:230px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;button&#160;onclick=&#34;if(currentTrip)&#160;showView('detail')&#34;&#160;class=&#34;p-3&#160;rounded-<br/>xl&#160;text-slate-400&#160;hover:text-indigo-600&#160;transition-all&#34;&gt;</p>
+<p style="position:absolute;top:253px;left:555px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:277px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;i&#160;data-lucide=&#34;map-pin&#34;&gt;&lt;/i&gt;</p>
+<p style="position:absolute;top:277px;left:438px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:301px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/button&gt;</p>
+<p style="position:absolute;top:301px;left:261px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:325px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/nav&gt;</p>
+<p style="position:absolute;top:325px;left:218px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:348px;left:128px;white-space:nowrap" class="ft00">&#160; &#160;&#160;&lt;/div&gt;</p>
+<p style="position:absolute;top:348px;left:196px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:372px;left:128px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:396px;left:128px;white-space:nowrap" class="ft00">&#160; &#160;&#160;&lt;script&gt;</p>
+<p style="position:absolute;top:396px;left:209px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:420px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//&#160;---&#160;Estat&#160;de&#160;l'Aplicació&#160;---</p>
+<p style="position:absolute;top:420px;left:375px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:444px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;let&#160;trips&#160;=&#160;JSON.parse(localStorage.getItem('tm_trips')&#160;||&#160;'[]');</p>
+<p style="position:absolute;top:444px;left:649px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:468px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;let&#160;currentTrip&#160;=&#160;null;</p>
+<p style="position:absolute;top:468px;left:331px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:491px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;apiKey&#160;=&#160;&#34;&#34;;&#160;//&#160;La&#160;clau&#160;s'injecta&#160;automàticament&#160;a&#160;l'entorn</p>
+<p style="position:absolute;top:491px;left:667px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:515px;left:128px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:539px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//&#160;---&#160;Inicialització&#160;---</p>
+<p style="position:absolute;top:539px;left:324px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:563px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;window.onload&#160;=&#160;()&#160;=&gt;&#160;{</p>
+<p style="position:absolute;top:563px;left:350px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:587px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;lucide.createIcons();</p>
+<p style="position:absolute;top:587px;left:341px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:610px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;renderTrips();</p>
+<p style="position:absolute;top:610px;left:290px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:634px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;};</p>
+<p style="position:absolute;top:634px;left:174px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:658px;left:128px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:682px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//&#160;---&#160;Navegació&#160;---</p>
+<p style="position:absolute;top:682px;left:309px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:706px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;function&#160;showView(viewId)&#160;{</p>
+<p style="position:absolute;top:706px;left:389px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:730px;left:128px;white-space:nowrap" class="ft03">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;document.querySelectorAll('section').forEach(s&#160;=&gt;&#160;<br/>s.classList.add('hidden'));</p>
+<p style="position:absolute;top:753px;left:326px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:777px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;document.getElementById(`view-${viewId}`).classList.remove('hidden');</p>
+<p style="position:absolute;top:777px;left:748px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:801px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p style="position:absolute;top:801px;left:180px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:825px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;nav&#160;=&#160;document.getElementById('bottom-nav');</p>
+<p style="position:absolute;top:825px;left:606px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:849px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;const&#160;fab&#160;=&#160;document.getElementById('chat-fab');</p>
+<p style="position:absolute;top:849px;left:576px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:873px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p style="position:absolute;top:873px;left:180px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:896px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;if&#160;(viewId&#160;===&#160;'landing')&#160;{</p>
+<p style="position:absolute;top:896px;left:375px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:920px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;nav.classList.add('hidden');</p>
+<p style="position:absolute;top:920px;left:411px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:944px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;fab.classList.add('hidden');</p>
+<p style="position:absolute;top:944px;left:409px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:968px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}&#160;else&#160;{</p>
+<p style="position:absolute;top:968px;left:233px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:991px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;nav.classList.remove('hidden');</p>
+<p style="position:absolute;top:991px;left:442px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1015px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;if&#160;(viewId&#160;===&#160;'detail')&#160;fab.classList.remove('hidden');</p>
+<p style="position:absolute;top:1015px;left:614px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1039px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;else&#160;fab.classList.add('hidden');</p>
+<p style="position:absolute;top:1039px;left:444px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1063px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}</p>
+<p style="position:absolute;top:1063px;left:186px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1087px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;window.scrollTo(0,0);</p>
+<p style="position:absolute;top:1087px;left:352px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1110px;left:128px;white-space:nowrap" class="ft00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;}</p>
+<p style="position:absolute;top:1110px;left:169px;white-space:nowrap" class="ft01">&#160;</p>
+<p style="position:absolute;top:1134px;left:128px;white-space:nowrap" class="ft01">&#160;</p>
+</div>
+</body>
+</html>
